@@ -1,0 +1,32 @@
+{
+  "generator": "Sitepeel 1.4.0",
+  "title": "DoorDash: Food, Grocery and Retail - Fast Same Day Delivery",
+  "source": "https://www.doordash.com/vertical_homepage",
+  "viewport": {
+    "width": 1920,
+    "height": 935
+  },
+  "elementCount": 1473,
+  "notes": [
+    "Scripts, frames, typed form values, editable text and credential URL parameters are excluded. Review visible page text before sharing."
+  ],
+  "assetsIncluded": true,
+  "unavailableAssets": [
+    {
+      "url": "https://img.cdn4dd.com/t/dd-norms/DDNorms-Regular.eot?#iefix",
+      "reason": "Asset returned HTTP 403."
+    },
+    {
+      "url": "https://img.cdn4dd.com/t/dd-norms/DDNorms-Medium.eot?#iefix",
+      "reason": "Asset returned HTTP 403."
+    },
+    {
+      "url": "https://img.cdn4dd.com/t/dd-norms/DDNorms-Bold.eot?#iefix",
+      "reason": "Asset returned HTTP 403."
+    },
+    {
+      "url": "https://img.cdn4dd.com/t/dd-norms/DDNorms-ExtraBold.eot?#iefix",
+      "reason": "Asset returned HTTP 403."
+    }
+  ]
+}

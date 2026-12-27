@@ -1,0 +1,178 @@
+[
+  {
+    "url": "https://cdn.doordash.com/static/img/favicon@2x.ico?dd-nonce",
+    "path": "assets/asset-001.ico"
+  },
+  {
+    "url": "https://img.cdn4dd.com/cdn-cgi/image/fit=contain,format=auto,width=800,quality=50/https://doordash-static.s3.amazonaws.com/media/photosV2/83672792-9ca9-44c8-94e9-a634a67e33e7-retina-large.png",
+    "path": "assets/asset-002.jpg"
+  },
+  {
+    "url": "https://img.cdn4dd.com/cdn-cgi/image/fit=contain,format=auto,width=800,quality=50/https://doordash-static.s3.amazonaws.com/media/photosV2/876092a5-6377-45a1-859a-13ff87e29824-retina-large.jpg",
+    "path": "assets/asset-003.jpg"
+  },
+  {
+    "url": "https://img.cdn4dd.com/p/fit=cover,width=400,format=auto,quality=50/media/photosV2/06eb5f21-2807-4ec9-841f-2579e7e6a1e6-retina-large.jpg",
+    "path": "assets/asset-004.jpg"
+  },
+  {
+    "url": "https://img.cdn4dd.com/cdn-cgi/image/fit=contain,format=auto,width=800,quality=50/https://doordash-static.s3.amazonaws.com/media/store/header/f29d7e57-7eae-483d-a8c5-2853bb0b65c6.jpg",
+    "path": "assets/asset-005.jpg"
+  },
+  {
+    "url": "https://img.cdn4dd.com/cdn-cgi/image/fit=contain,format=auto,width=800,quality=50/https://doordash-static.s3.amazonaws.com/media/store/header/ac11e5e6-4ae2-4d34-8eda-bfe4d27ffc4f.png",
+    "path": "assets/asset-006.jpg"
+  },
+  {
+    "url": "https://img.cdn4dd.com/cdn-cgi/image/fit=contain,format=auto,width=800,quality=50/https://doordash-static.s3.amazonaws.com/media/store/header/14c2d6e1-d02c-4674-9d90-93d19315042c.jpg",
+    "path": "assets/asset-007.jpg"
+  },
+  {
+    "url": "https://img.cdn4dd.com/cdn-cgi/image/fit=contain,format=auto,width=800,quality=50/https://doordash-static.s3.amazonaws.com/media/photosV2/f4fac073-4c6d-42c6-9b46-4f98915d023a-retina-large.png",
+    "path": "assets/asset-008.jpg"
+  },
+  {
+    "url": "https://img.cdn4dd.com/p/fit=cover,width=400,format=auto,quality=50/media/photosV2/fd8ee0d5-e2ae-4be6-96c5-e63c1d727a3e-retina-large.png",
+    "path": "assets/asset-009.png"
+  },
+  {
+    "url": "https://img.cdn4dd.com/p/fit=cover,width=400,format=auto,quality=50/media/photosV2/71031b74-d373-4dd7-8665-7a5a23c70ade-retina-large.png",
+    "path": "assets/asset-010.png"
+  },
+  {
+    "url": "https://img.cdn4dd.com/cdn-cgi/image/fit=cover,width=96,height=96,format=auto,quality=50/https://doordash-static.s3.amazonaws.com/media/restaurant/cover_square/43ef5311-2c87-4892-8f60-c278ea5d1f0d.png",
+    "path": "assets/asset-011.jpg"
+  },
+  {
+    "url": "https://img.cdn4dd.com/cdn-cgi/image/fit=contain,width=550,height=550,format=auto,quality=50/https://doordash-static.s3.amazonaws.com/media/photosV2/6df46542-6506-41f6-a852-fe26d285f92c-retina-large-variant-1.jpg",
+    "path": "assets/asset-012.jpg"
+  },
+  {
+    "url": "https://img.cdn4dd.com/cdn-cgi/image/fit=contain,width=550,height=550,format=auto,quality=50/https://doordash-static.s3.amazonaws.com/media/photosV2/ef7d22fa-5bd6-4ab0-a0b5-844e17e5a950-retina-large-variant-1.jpg",
+    "path": "assets/asset-013.jpg"
+  },
+  {
+    "url": "https://img.cdn4dd.com/cdn-cgi/image/fit=contain,width=550,height=550,format=auto,quality=50/https://doordash-static.s3.amazonaws.com/media/photosV2/603abb00-652f-4f93-8e13-41c84f54fc28-retina-large-variant-1.jpg",
+    "path": "assets/asset-014.jpg"
+  },
+  {
+    "url": "https://img.cdn4dd.com/cdn-cgi/image/fit=contain,width=550,height=550,format=auto,quality=50/https://doordash-static.s3.amazonaws.com/media/photosV2/f3c30a19-f691-410e-a70c-a7959c8016e3-retina-large-variant-1.jpg",
+    "path": "assets/asset-015.jpg"
+  },
+  {
+    "url": "https://img.cdn4dd.com/cdn-cgi/image/fit=contain,width=550,height=550,format=auto,quality=50/https://doordash-static.s3.amazonaws.com/media/photosV2/5c721a6d-e29c-4890-9459-9beff5ca57f0-retina-large-variant-1.jpg",
+    "path": "assets/asset-016.jpg"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/dd-norms/DDNorms-Regular.woff2",
+    "path": "assets/asset-017.woff2"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/dd-norms/DDNorms-Regular.woff",
+    "path": "assets/asset-018.woff"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/dd-norms/DDNorms-Regular.ttf",
+    "path": "assets/asset-019.ttf"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/dd-norms/DDNorms-Medium.woff2",
+    "path": "assets/asset-021.woff2"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/dd-norms/DDNorms-Medium.woff",
+    "path": "assets/asset-022.woff"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/dd-norms/DDNorms-Medium.ttf",
+    "path": "assets/asset-023.ttf"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/dd-norms/DDNorms-Bold.woff2",
+    "path": "assets/asset-025.woff2"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/dd-norms/DDNorms-Bold.woff",
+    "path": "assets/asset-026.woff"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/dd-norms/DDNorms-Bold.ttf",
+    "path": "assets/asset-027.ttf"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/dd-norms/DDNorms-ExtraBold.woff2",
+    "path": "assets/asset-029.woff2"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/dd-norms/DDNorms-ExtraBold.woff",
+    "path": "assets/asset-030.woff"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/dd-norms/DDNorms-ExtraBold.ttf",
+    "path": "assets/asset-031.ttf"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/TTNorms-ExtraBold.woff2",
+    "path": "assets/asset-033.woff2"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/TTNorms-ExtraBold.woff",
+    "path": "assets/asset-034.woff"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/TTNorms-ExtraBold.ttf",
+    "path": "assets/asset-035.ttf"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/TTNorms-ExtraBold.eot?#iefix",
+    "path": "assets/asset-036.eot"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/TTNorms-Bold.woff2",
+    "path": "assets/asset-037.woff2"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/TTNorms-Bold.woff",
+    "path": "assets/asset-038.woff"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/TTNorms-Bold.ttf",
+    "path": "assets/asset-039.ttf"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/TTNorms-Bold.eot?#iefix",
+    "path": "assets/asset-040.eot"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/TTNorms-Medium.woff2",
+    "path": "assets/asset-041.woff2"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/TTNorms-Medium.woff",
+    "path": "assets/asset-042.woff"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/TTNorms-Medium.ttf",
+    "path": "assets/asset-043.ttf"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/TTNorms-Medium.eot?#iefix",
+    "path": "assets/asset-044.eot"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/TTNorms-Regular.woff2",
+    "path": "assets/asset-045.woff2"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/TTNorms-Regular.woff",
+    "path": "assets/asset-046.woff"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/TTNorms-Regular.ttf",
+    "path": "assets/asset-047.ttf"
+  },
+  {
+    "url": "https://img.cdn4dd.com/t/TTNorms-Regular.eot?#iefix",
+    "path": "assets/asset-048.eot"
+  }
+]
